@@ -1,5 +1,5 @@
 **Soal Latihan OOP: Sistem Manajemen**
-Armada Kendaraan Logistik
+**Armada Kendaraan Logistik**
 
 Anda ditugaskan merancang arsitektur backend untuk sistem manajemen armada (Fleet
 Management System) di sebuah perusahaan logistik menggunakan bahasa pemrograman
